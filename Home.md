@@ -1,4 +1,4 @@
-![](images/okhttpfinal.jpg)
+![](https://github.com/pengjianbo/OkHttpFinal/blob/master/images/okhttpfinal.jpg)
 OkHttp封装的一个简单易用HTTP请求和文件下载管理框架。
 
 # OkHttpFinal功能简述
