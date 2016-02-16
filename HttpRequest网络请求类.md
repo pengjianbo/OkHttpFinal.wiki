@@ -1,0 +1,4 @@
+# HttpRequest网络请求类
+可以执行GET,POST,PUT,DELETE,HEAD,PATCH请求，支持Cancel请求，支持文件下载
+
+注意：执行网络请求时框架会默认把请求的URL做为请求的tag设置到okhttp中，所以在cancel请求是tag就是你请求的URL
