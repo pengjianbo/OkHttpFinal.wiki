@@ -22,9 +22,9 @@ OkHttp封装的一个简单易用HTTP请求和文件下载管理框架。
 下载这个[JAR](https://github.com/pengjianbo/OkHttpFinal/tree/master/downloads) 或者通过Gradle抓取:
 
 ```gradle
-compile 'cn.finalteam:okhttpfinal:2.0.0'
+compile 'cn.finalteam:okhttpfinal:2.0.3'
 #带下载管理
-compile 'cn.finalteam:okhttpfinal-dm:2.0.0'
+compile 'cn.finalteam:okhttpfinal-dm:2.0.3'
 ```
 
 ##eclipse使用
