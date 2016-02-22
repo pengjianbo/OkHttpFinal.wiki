@@ -12,5 +12,5 @@ RequestParams包含请求参数、请求header和请求协议的设置类。Requ
 
     参数为JSONObject，如果JSONObject为空这使用RequestParams转换成JSONObject做为请求参数
 * 设置请求主体（setCustomRequestBody方法）
-* 请求体传递String（setRequestBodyString或setRequestBody方法）
+* 请求体传递String或JSON String（setRequestBodyString或setRequestBody方法）
 
